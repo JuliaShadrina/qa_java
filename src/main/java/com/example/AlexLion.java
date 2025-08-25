@@ -5,9 +5,9 @@ import java.util.List;
 
 public class AlexLion extends Lion {
 
-    public AlexLion(Predator predator) throws Exception {
+    public AlexLion(Feline feline) throws Exception {
         // Алекс всегда самец
-        super("Самец", predator);
+        super("Самец", feline);
     }
 
     @Override

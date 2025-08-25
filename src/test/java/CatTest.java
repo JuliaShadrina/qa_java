@@ -29,7 +29,7 @@ public class CatTest {
     }
 
     @Test
-    public void GetFoodTest() throws Exception {
+    public void getFoodTest() throws Exception {
         Cat cat = new Cat(mockFeline);
         List<String> expected = List.of("Животные", "Птицы", "Рыба");
         Mockito.when(cat.getFood()).thenReturn(List.of("Животные", "Птицы", "Рыба"));

@@ -17,27 +17,27 @@ public class AlexLionTest {
     private Feline feline; // стаб-зависимость
 
     @Test
-    public void AlexHasNoKittensTest() throws Exception {
+    public void alexHasNoKittensTest() throws Exception {
         AlexLion alex = new AlexLion(feline);
         assertEquals("У Алекса не должно быть львят", 0, alex.getKittens());
     }
 
     @Test
-    public void AlexFriendsTest() throws Exception {
+    public void alexFriendsTest() throws Exception {
         AlexLion alex = new AlexLion(feline);
         List<String> expectedFriends = Arrays.asList("Марти", "Глория", "Мелман");
         assertEquals("У Алекса должны быть друзья Марти, Глория и Мелман", expectedFriends, alex.getFriends());
     }
 
     @Test
-    public void AlexPlaceOfLivingTest() throws Exception {
+    public void alexPlaceOfLivingTest() throws Exception {
         AlexLion alex = new AlexLion(feline);
         assertEquals("Алекс должен жить в Нью-Йоркском зоопарке",
                 "Нью-Йоркский зоопарк", alex.getPlaceOfLiving());
     }
 
     @Test
-    public void AlexIsAlwaysMaleTest() throws Exception {
+    public void alexIsAlwaysMaleTest() throws Exception {
         AlexLion alex = new AlexLion(feline);
         assertTrue("Алекс всегда должен быть самцом с гривой", alex.doesHaveMane());
     }
